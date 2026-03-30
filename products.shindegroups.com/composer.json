@@ -1,0 +1,25 @@
+{
+  "name": "yourco/product-qr-portal",
+  "description": "Product Document QR Portal — secure document delivery via QR codes",
+  "type": "project",
+  "require": {
+    "php": ">=8.1"
+  },
+  "require-dev": {},
+  "autoload": {
+    "files": [
+      "src/config.php",
+      "src/db.php",
+      "src/auth.php",
+      "src/helpers.php",
+      "src/mailer.php"
+    ]
+  },
+  "config": {
+    "optimize-autoloader": true
+  },
+  "scripts": {
+    "install-db": "php -r \"require 'src/config.php'; $sql=file_get_contents('schema.sql'); db()->exec($sql);\"",
+    "hash-password": "php -r \"echo password_hash($argv[1], PASSWORD_BCRYPT) . PHP_EOL;\""
+  }
+}

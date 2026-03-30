@@ -1,0 +1,73 @@
+[21-Feb-2026 06:27:20 UTC] HRMS DB Connection Failed: SQLSTATE[HY000] [1045] Access denied for user 'h1m7xunng33o_hrms'@'localhost' (using password: YES)
+[21-Feb-2026 06:27:23 UTC] HRMS DB Connection Failed: SQLSTATE[HY000] [1045] Access denied for user 'h1m7xunng33o_hrms'@'localhost' (using password: YES)
+[21-Feb-2026 06:27:26 UTC] HRMS DB Connection Failed: SQLSTATE[HY000] [1045] Access denied for user 'h1m7xunng33o_hrms'@'localhost' (using password: YES)
+[21-Feb-2026 06:27:34 UTC] HRMS DB Connection Failed: SQLSTATE[HY000] [1045] Access denied for user 'h1m7xunng33o_hrms'@'localhost' (using password: YES)
+[21-Feb-2026 06:27:45 UTC] HRMS DB Connection Failed: SQLSTATE[HY000] [1045] Access denied for user 'h1m7xunng33o_hrms'@'localhost' (using password: YES)
+[21-Feb-2026 06:27:53 UTC] HRMS DB Connection Failed: SQLSTATE[HY000] [1045] Access denied for user 'h1m7xunng33o_hrms'@'localhost' (using password: YES)
+[21-Feb-2026 06:28:08 UTC] HRMS DB Connection Failed: SQLSTATE[HY000] [1045] Access denied for user 'h1m7xunng33o_hrms'@'localhost' (using password: YES)
+[21-Feb-2026 06:30:54 UTC] HRMS DB Connection Failed: SQLSTATE[HY000] [1045] Access denied for user 'h1m7xunng33o_hrms'@'localhost' (using password: YES)
+[21-Feb-2026 06:33:46 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:33:50 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:33:56 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:34:00 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:34:03 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:34:06 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:34:10 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:35:37 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:36:01 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:37:32 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 06:37:35 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[21-Feb-2026 12:13:30 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[22-Feb-2026 17:10:55 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[25-Feb-2026 03:54:02 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[26-Feb-2026 05:10:44 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[28-Feb-2026 04:15:47 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[01-Mar-2026 22:57:03 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[02-Mar-2026 03:32:35 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[02-Mar-2026 03:37:21 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[03-Mar-2026 12:27:20 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 19:56:13 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 19:56:14 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 19:56:28 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 19:57:40 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:01:29 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:19:14 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:19:14 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:19:16 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:19:22 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:54:16 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:54:16 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:54:26 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:54:50 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 20:55:54 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[07-Mar-2026 21:43:39 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[08-Mar-2026 07:07:13 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[08-Mar-2026 11:26:56 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[08-Mar-2026 13:28:29 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[09-Mar-2026 16:22:39 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[09-Mar-2026 22:11:29 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[10-Mar-2026 05:26:36 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[10-Mar-2026 05:30:46 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[10-Mar-2026 05:36:09 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[11-Mar-2026 12:36:04 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[11-Mar-2026 15:05:05 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[11-Mar-2026 18:40:57 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[12-Mar-2026 02:55:37 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[13-Mar-2026 02:46:05 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[13-Mar-2026 04:15:07 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[13-Mar-2026 11:16:25 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[13-Mar-2026 15:19:47 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[13-Mar-2026 15:57:01 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[14-Mar-2026 11:48:22 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[14-Mar-2026 17:57:21 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[14-Mar-2026 17:57:31 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[18-Mar-2026 21:35:24 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[19-Mar-2026 02:31:40 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[19-Mar-2026 21:54:16 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[22-Mar-2026 16:14:46 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[24-Mar-2026 03:28:56 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[25-Mar-2026 05:39:12 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[25-Mar-2026 05:42:01 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[25-Mar-2026 05:42:16 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[27-Mar-2026 15:39:39 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist
+[27-Mar-2026 15:39:40 UTC] Dashboard Fetch Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hrms_db.notifications' doesn't exist

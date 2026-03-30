@@ -1,0 +1,30 @@
+Options -Indexes
+Options -MultiViews
+
+# Remove X-Powered-By header
+Header always unset X-Powered-By
+
+# Security headers
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-XSS-Protection "1; mode=block"
+
+RewriteEngine On
+
+# Force HTTPS (uncomment on production)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Rewrite  /p/PUBLICID?t=TOKEN  →  /p/index.php/PUBLICID?t=TOKEN
+RewriteRule ^p/([A-F0-9]{12})$ /p/index.php [L,QSA,E=PATH_INFO:/$1]
+
+# Block direct access to uploads directory (double protection)
+RewriteRule ^uploads/.*$ - [F,L]
+
+# Block access to src/ directory
+RewriteRule ^src/.*$ - [F,L]
+
+# Block access to .env and composer files
+RewriteRule ^\.env$ - [F,L]
+RewriteRule ^composer\..*$ - [F,L]

@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Shinde Groups - Power Control Center Panels</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=Ubuntu:wght@400;500&display=swap" rel="stylesheet"> 
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+     <!-- Topbar Start -->
+    <div class="container-fluid bg-light p-0">
+        <div class="row gx-0 d-none d-lg-flex">
+            <div class="col-lg-7 px-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+                    <small class="fa fa-envelope text-primary me-2"></small>
+                    <small>shyam@shindegroups.com</small>
+                </div>
+                <div class="h-100 d-inline-flex align-items-center py-3">
+                    <small class="fa fa-phone-alt text-primary me-2"></small>
+                    <small>+91 997 564 4816</small>
+                </div>
+            </div>
+            <div class="col-lg-5 px-5 text-end">
+                <div class="h-100 d-inline-flex align-items-center">
+                    <a class="btn btn-sm-square bg-white text-primary me-1" href="javascript:void(0);"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-sm-square bg-white text-primary me-1" href="javascript:void(0);"><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-sm-square bg-white text-primary me-1" href="javascript:void(0);"><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-sm-square bg-white text-primary me-0" href="javascript:void(0);"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
+        <a href="https://shindegroups.com" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+        <img src="img/logo.png" alt="shindegroup" style="width: 188px;">
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="https://shindegroups.com" class="nav-item nav-link">Home</a>
+                <a href="about" class="nav-item nav-link">About</a>
+                <a href="products" class="nav-item nav-link active">Products</a>
+                <a href="contact" class="nav-item nav-link">Contact</a>
+            </div>
+            <a href="contact#contact" class="btn btn-primary py-4 px-lg-5 d-none d-lg-block">Get A Quote<i class="fa fa-arrow-right ms-3"></i></a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header mb-5 p-0" style="background-image: url(img/carousel-bg-2.jpg);">
+        <div class="container-fluid page-header-inner py-5">
+            <div class="container text-center">
+                <h1 class="display-3 text-white mb-3 animated slideInDown">Products</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center text-uppercase">
+                        <li class="breadcrumb-item"><a href="https://shindegroups.com">Home</a></li>
+                        <li class="breadcrumb-item text-white active" aria-current="page">Products</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+    <!-- Service Start -->
+    <div class="container-xxl service py-5">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="text-primary text-uppercase">Our Products</h6>
+                <h1 class="mb-5" id="products">Explore Our Products</h1>
+            </div>
+            <div class="row g-4 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="col-lg-4">
+                    <div class="nav w-100 nav-pills me-4">
+                        <button class="nav-link w-100 d-flex align-items-center text-start  mb-41 active" data-bs-toggle="pill" data-bs-target="#tab-pane-1" type="button">
+                            <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-1"><h4 class="m-0">PCC Panels</h4></a>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start mb-41" data-bs-toggle="pill" data-bs-target="#tab-pane-2" type="button">
+                            <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-2"><h4 class="m-0">MCC Panels</h4></a>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start mb-41" data-bs-toggle="pill" data-bs-target="#tab-pane-3" type="button">
+                            <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-3"><h4 class="m-0">PLC & RIO Panels</h4></a>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start mb-41" data-bs-toggle="pill" data-bs-target="#tab-pane-4" type="button">
+                           <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-4"><h4 class="m-0">Instrument & Mimic Panels</h4></a>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start mb-41" data-bs-toggle="pill" data-bs-target="#tab-pane-5" type="button">
+                            <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-5"><h4 class="m-0">Starter Panels</h4></a>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start mb-41" data-bs-toggle="pill" data-bs-target="#tab-pane-6" type="button">
+                            <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-6"><h4 class="m-0">Pneumatic Control Panels</h4></a>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start mb-41" data-bs-toggle="pill" data-bs-target="#tab-pane-7" type="button">
+                            <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-7"><h4 class="m-0">RCP & Junction Box</h4></a>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start mb-41" data-bs-toggle="pill" data-bs-target="#tab-pane-8" type="button">
+                            <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-8"><h4 class="m-0">Module Panels</h4></a>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start mb-41" data-bs-toggle="pill" data-bs-target="#tab-pane-9" type="button">
+                            <i class="fa fa-share fa-1x me-3"></i>
+                            <a href="#tab-pane-9"><h4 class="m-0">Wiring & Harness</h4></a>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="tab-content w-100">
+                        <div class="tab-pane fade show active" id="tab-pane-1">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/pccpanel.png" alt="pccpanel">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Power Control Center Panels</h3>
+                                    <!-- <p class="mb-4">xyz</p> -->
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>IEC 61439 Specifications</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Power Control Center are designed to meet as per IEC 61439 as global requirements.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>PCC Panel with 4000A, 3200A & 2000A Incomer and Bus coupler Section & Busbar System.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>PCC Panel Manufacturing with Switchgear Makes like.</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Siemens</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>ABB</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Schneider</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>L & T</p>
+
+
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show" id="tab-pane-2">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/mcc.png" alt="mcc">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Motor Control Center Panels</h3>
+                                    <!-- <p class="mb-4">xyz</p> -->
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Our MCC Panels are designed in accordance with the IEC 61439-1 specifications, ensuring high-quality standards. We offer MCC Panels fabricated using both Stainless Steel (SS) and Mild Steel (MS) materials, providing flexibility in options based on your specific requirements.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Motor Control Centers are designed to meet IEC 61439 specifications with Standard & Rittal Busbar System.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>MCC Panels with RITTAL MAKE 'Ri4POWER' Structured System Solution & RiLine60 Busbar System for Export Projects.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>MCC Panels fabricated with 'Ingress Protection' in SS & MS material, As per customer requirments.(IP Cert.) </p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>MCC Panel Manufacturing with Switchgear Makes like.</p>
+                                    
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Siemens</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>ABB</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Schneider</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Rockwell Automation (AB)</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>L & T</p>
+
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Types of MCC Panels :</p>
+                                    
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Compartmental MCC</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Non Compartmental MCC</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Intelligent MCC : MCC with Rockwell Automation & Siemens Products.</p>
+                                    
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show" id="tab-pane-3">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/plc.jpg" alt="plc">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">PLC & RIO Panels</h3>
+                                    <!-- <p class="mb-4">xyz</p> -->
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>>PLC Panels used for Industrial Automation with various PLC Systems and with different combination as per customer requirement.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Siemens</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>S7-300</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>S7-400</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>ET-200S RIO Panels</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>DCS System</p>
+
+
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>ABB</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Rockwell Automation</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Rockwell Automation</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Micro Logix 1200, 1500</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>SLC 300, SLC500 control logic</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Flex Logic</p>
+
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>B & R</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>X20 BM11</p>
+
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Mistubishi</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Schneider</p>
+
+                                    <p><i class="fa fa-paper-plane text-success me-3"></i><b>HMI Panel</b></p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>HMI with different Makes like</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Siemens</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Beijer</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Rockwell Automation</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>ABB</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>B & R</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Schneider</p>
+
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show" id="tab-pane-4">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/mcp.webp" alt="mcp">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Instrument & Mimic Panels</h3>
+                                    <!-- <p class="mb-4">xyz</p> -->
+                                    <p><i class="fa fa-paper-plane text-success me-3"></i><b>Instrument Panel</b></p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Instrument panel shows the Process value or variable.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>There are different types of instruments like.</p>
+                                    <p><i class="fa fa-angle-right text-success me-3"></i>Level</p>
+                                    <p><i class="fa fa-angle-right text-success me-3"></i>Flow</p>
+                                    <p><i class="fa fa-angle-right text-success me-3"></i>Temperature Indicators</p>
+                                    <p><i class="fa fa-angle-right text-success me-3"></i>Totaliser</p>
+
+                                    <p><i class="fa fa-paper-plane text-success me-3"></i><b>MIMIC Panel</b></p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>It provides the approximate plant representation.</p>
+
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show" id="tab-pane-5">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/startarpanel.png" alt="startarpanel">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Starter Panels</h3>
+                                    <p><i class="fa fa-paper-plane text-success me-3"></i><b>VFD Starter</b></p>
+                                    <p class="mb-4">VFD  are used to control  the speed and torque of the Motor with use of variable frequent. </p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>VFD's Makes used are :</p>
+                                   <p><i class="fa fa-check text-success1 me-3"></i>Danfoss</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Siemens</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>ABB</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Schneider</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Rockwell Automation (AB)</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Mistubishi</p>
+
+
+
+                                    <p><i class="fa fa-paper-plane text-success me-3"></i><b>Soft Starters</b>
+                                    </p>
+                                    <p class="mb-4">Soft Starters are mainly used for powering AC Motors in fixed speed applications. They used for gradually slope up and slope down the speed of the motor.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Soft Starter Makes are :</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Siemens</p>                              
+                                    <p><i class="fa fa-check text-success1 me-3"></i>ABB</p>
+                                    <p><i class="fa fa-check text-success1 me-3"></i>Danfoss</p>
+
+                                    <p><i class="fa fa-paper-plane text-success me-3"></i><b>DOL & S/D Starter</b>
+                                    </p>
+                                    <p class="mb-4">To start & Stop the motor in Local & Remote with and without PLC..</p>
+
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show" id="tab-pane-6">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/pcp.png" alt="pcp">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Pneumatic Control Panels</h3>
+                                    <!-- <p class="mb-4">xyz</p> -->
+                                     <p><i class="fa fa-angle-double-right text-success me-3"></i>Our Pneumatic Panels are designed to provide complete control and management of pneumatic systems. They are equipped with a wide range of high-quality pneumatic fittings, manifolds, valves, air regulators, and filters to ensure smooth and efficient operation of your pneumatic processes.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Pneumatic fittings of Burket, Festo and Norgen Makes used in Pneumatic Panel.</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>SMC</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Pnumax</p>
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Norgren</p>
+
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show" id="tab-pane-7">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/box.webp" alt="box">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">RCP & Junction Box</h3>
+                                    <!-- <p class="mb-4">xyz</p> -->
+                                   <p><i class="fa fa-angle-double-right text-success me-3"></i>Remote Control Panels (RCPs) are specifically designed for remote operations, allowing users to control and monitor equipment or systems from a centralized location.</p>
+          <p><i class="fa fa-angle-double-right text-success me-3"></i>Junction Boxes (JBs) serve as crucial connectors between the main panel and the field, providing a central point for routing and distributing electrical connections.</p>
+          <p><i class="fa fa-angle-double-right text-success me-3"></i>Our RCPs and JBs are manufactured using high-quality materials, including Mild Steel (MS) and Stainless Steel (SS) for fabrication. These panels are certified with IP (Ingress Protection) certificates for IP 54 and IP 55, ensuring robust protection against dust, moisture, and other environmental factors.</p>
+          <p><i class="fa fa-angle-double-right text-success me-3"></i>In addition, our Polycarbonate Junction Boxes are certified with IP 67, offering superior protection against dust and water immersion.</p>
+
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show" id="tab-pane-8">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/Module-Panels.jpg" alt="Module Panels">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Module Panels</h3>
+                                    <!-- <p class="mb-4">xyz</p> -->
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Manufacturing of all types of Panel related to the Processing Modules Like.</p>
+
+                                    <p><i class="fa fa-check text-success1 me-3"></i>CLARA</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>ALCIP</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>ALSAFE</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>2 Touch</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>ALDOX</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>Stritherm</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>Auto Lacta</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>TP-CIP</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>Hot Fill Pasteurizer</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>Tetra Flex</p>
+                    <p><i class="fa fa-check text-success1 me-3"></i>Sterilizer</p>
+
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade show" id="tab-pane-9">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100" src="img/ser/Wiring-Harness.jpg" alt="Wiring-Harness">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Wiring & Harness</h3>
+                                    <!-- <p class="mb-4">xyz</p> -->
+                                    <p><i class="fa fa-angle-double-right text-success me-3"></i>Our Wiring & Harness solutions are specifically designed to meet the rigorous requirements of both geometric and electrical specifications. We understand the critical role that cable harnesses play in modern industrial and commercial applications, and we strive to deliver high-quality, reliable, and efficient solutions that meet our customers' unique needs.</p>
+                                    
+                                    <a href="#contact1" class="btn btn-primary py-3 px-5 mt-3">Contact Us<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- Booking Start -->
+    <div class="container-fluid bg-secondary booking my-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="row gx-5">
+                                <div class="col-lg-6 py-5">
+                        <h1 class="text-white mb-4">Why Choose Us?</h1>
+                        <p class="text-white mb-0">We manufacture and supply technologically advanced products that are highly regarded in various manufacturing processes. Our control panels are fabricated with the use of high-quality materials such as MS & SS, and are designed and engineered to perfection using our exceptional capabilities in designing and engineering.</p><br>
+                    <h5 class="text-white">At Shinde Groups, we stand out for several compelling reasons:</h5>
+                    <p class="text-white"><i class="fa fa-check text-success1 me-3 text-white"></i>Cutting-Edge Technology</p>
+                    <p class="text-white"><i class="fa fa-check text-success1 me-3 text-white"></i>Comprehensive Solutions</p>
+                    <p class="text-white"><i class="fa fa-check text-success1 me-3 text-white"></i>Quality without Compromise</p>
+                    <p class="text-white"><i class="fa fa-check text-success1 me-3 text-white"></i>Competitive Pricing</p>
+                    <p class="text-white"><i class="fa fa-check text-success1 me-3 text-white"></i>Expertise and Experience</p>
+                    <p class="text-white"><i class="fa fa-check text-success1 me-3 text-white"></i>Customer-centric Approach</p>
+                </div>
+                <div class="col-lg-6" id="contact1">
+                    <div class="bg-primary h-100 d-flex flex-column justify-content-center text-center p-5 wow zoomIn" data-wow-delay="0.6s">
+                        <h3 class="text-white mb-4">Schedule Your Free Consultation</h3>
+                        <form method="post" class="row" id="submit-to-google-sheet1">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="name1" name="name" placeholder="Your Name">
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="number1" name="number" placeholder="Subject">
+                                        <label for="subject">Your Contact Number</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email1" name="email" placeholder="Your Email">
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" placeholder="Leave a message here" id="message1" name="message" style="height: 100px"></textarea>
+                                        <label for="message">Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button id="contact_submit1" class="btn btn1 btn-secondary w-100 py-3" type="button" onclick="submitFrm('1')">Send Message</button>
+                                    <button type="button" class="btn btn2 w-100" style="display:none;" disabled><i class="fa fa-refresh fa-spin"></i>Loading</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Booking End -->
+
+
+    <!-- Testimonial Start -->
+    <!-- <div class="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="text-center">
+                <h6 class="text-primary text-uppercase">Testimonial</h6>
+                <h1 class="mb-5">Our Clients Say!</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel position-relative">
+                <div class="testimonial-item text-center">
+                    <img class="bg-light rounded-circle p-2 mx-auto mb-3" src="img/testimonial-1.jpg" style="width: 80px; height: 80px;">
+                    <h5 class="mb-0">Client Name</h5>
+                    <p>Profession</p>
+                    <div class="testimonial-text bg-light text-center p-4">
+                    <p class="mb-0">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+                    </div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <img class="bg-light rounded-circle p-2 mx-auto mb-3" src="img/testimonial-2.jpg" style="width: 80px; height: 80px;">
+                    <h5 class="mb-0">Client Name</h5>
+                    <p>Profession</p>
+                    <div class="testimonial-text bg-light text-center p-4">
+                    <p class="mb-0">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+                    </div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <img class="bg-light rounded-circle p-2 mx-auto mb-3" src="img/testimonial-3.jpg" style="width: 80px; height: 80px;">
+                    <h5 class="mb-0">Client Name</h5>
+                    <p>Profession</p>
+                    <div class="testimonial-text bg-light text-center p-4">
+                    <p class="mb-0">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+                    </div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <img class="bg-light rounded-circle p-2 mx-auto mb-3" src="img/testimonial-4.jpg" style="width: 80px; height: 80px;">
+                    <h5 class="mb-0">Client Name</h5>
+                    <p>Profession</p>
+                    <div class="testimonial-text bg-light text-center p-4">
+                    <p class="mb-0">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+    <!-- Testimonial End -->
+
+<!-- logo -->
+    <div class="container-xxl wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="text-center">
+                <h6 class="text-primary text-uppercase">Our Customers</h6>
+                <h1>Our Beloved Customers!</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel text-center">
+                <img src="img/clogos/Artboard 1.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 2.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 3.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 4.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 5.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 6.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 7.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 8.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 9.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 10.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 11.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 12.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 13.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 14.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 15.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 16.png" alt="ADOBE">
+                <img src="img/clogos/Artboard 17.png" alt="ADOBE">
+            </div>
+        </div>
+    </div>
+    <!-- logo -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light footer pt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Corporate Office Address</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>902 A Sundaram Rudra Apartment keshnand Phata Near Nexa Showroom Wagholi Pune 412207</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a href="tel:+919975644816">+91 997 564 4816</a></p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i><a href="mailto:shyam@shindegroups.com">shyam@shindegroups.com</a></p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-outline-light btn-social" href="javascript:void(0);"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="javascript:void(0);"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="javascript:void(0);"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-social" href="javascript:void(0);"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Factory Address</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Sai Industrial Estate Sr. No. 46/15, Manaji Nagar, Near Bank of Maharashtra Chowk, Narhe Road, Narhe Pune, 411041</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a href="tel:+919975644816">+91 997 564 4816</a></p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i><a href="mailto:shyam@shindegroups.com">shyam@shindegroups.com</a></p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Products</h4>
+                    <a class="btn btn-link" href="#products">PCC Panels</a>
+                    <a class="btn btn-link" href="#products">MCC Panels</a>
+                    <a class="btn btn-link" href="#products">Module Panels</a>
+                    <a class="btn btn-link" href="#products">Starter Panels</a>
+                    <a class="btn btn-link" href="#products">PLC & RIO Panels</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Products</h4>
+                    <a class="btn btn-link" href="#products">Pneumatic Control Panels</a>
+                    <a class="btn btn-link" href="#products">RCP & Junction Box</a>
+                    <a class="btn btn-link" href="#products">Instrument & Mimic Panels</a>
+                    <a class="btn btn-link" href="#products">Wiring & Harness</a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-5 text-center text-md-start">
+                        <div class="footer-menu">
+                            <a href="https://shindegroups.com">Home</a>
+                            <a href="about">About</a>
+                            <a href="products">Products</a>
+                            <a href="contact">Contact</a>
+                        </div><br>
+                    </div>
+                    <div class="col-md-7 text-center text-md-end mb-3 mb-md-0">
+                        Copyright &copy; 2023 Shinde Groups | All Right Reserved | Designed By <a href="https://digitizemojo.in" target="_blank">Digitize Mojo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+
+</html>
