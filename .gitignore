@@ -1,16 +1,28 @@
-.idea
-themes/classicgrey
-themes/deepblue
-themes/ohcanada
-themes/default/cache
-cache/*.tpl.php
+# OS files
 .DS_Store
-global/config.php
+Thumbs.db
 
-upload/*
-!upload/index.html
-modules/*
-!modules/index.html
-global/api/*
-!global/api/index.html
+# IDE
+.idea/
+.vscode/
 
+# Sensitive config — NEVER commit credentials
+backend/db.php
+backend/includes/config.php
+backend/includes/contact_config.php
+
+# Uploaded user files
+uploads/*
+!uploads/.htaccess
+
+# Logs
+error_log
+*.log
+
+# Zip/archive files
+*.zip
+*.tar.gz
+*.tar
+
+# Local SQL setup (dev only)
+backend/setup_local_db.sql

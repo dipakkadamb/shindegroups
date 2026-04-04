@@ -1,0 +1,14 @@
+# Disable directory listing
+Options -Indexes
+
+# Block .git access
+RedirectMatch 404 /\.git
+
+# Enable URL rewriting
+RewriteEngine On
+
+# Remove .html extension — e.g. /products -> /products.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^\.]+)$ $1.html [L]

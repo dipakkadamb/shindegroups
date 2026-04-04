@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shinde Electricals Letterhead Generator</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { 
+      margin: 0; 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      background: #f5f5f5; 
+      padding: 20px; 
+      line-height: 1.6;
+    }
+    .container { max-width: 1200px; margin: 0 auto; display: flex; gap: 30px; }
+    .form-section { flex: 1; background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .preview-section { flex: 1.2; }
+    .page { 
+      width: 210mm; 
+      min-height: 297mm; 
+      margin: 0 auto; 
+      background: white; 
+      box-shadow: 0 0 20px rgba(0,0,0,0.1); 
+      padding: 20mm 18mm; 
+      position: relative;
+    }
+    .header { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: flex-start; 
+      margin-bottom: 25px; 
+      padding-bottom: 12px; 
+      border-bottom: 3px solid #1e3a8a; 
+      gap: 15px;
+    }
+    .logo-container {
+      flex-shrink: 0;
+    }
+    .logo-img {
+      height: 80px;
+      width: auto;
+      object-fit: contain;
+    }
+    .logo-section { flex: 1; }
+    .logo-text { 
+      font-size: 20px; 
+      font-weight: 800; 
+      color: #1e3a8a; 
+      margin: 0; 
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .tagline { 
+      font-size: 12px; 
+      color: #dc2626; 
+      font-weight: 600; 
+      margin: 6px 0 0; 
+      letter-spacing: 1px;
+    }
+    .company-info { 
+      text-align: right; 
+      font-size: 12px; 
+      color: #374151; 
+      line-height: 1.4;
+    }
+    .recipient-section { margin: 30px 0; }
+    .recipient-details { 
+      font-size: 12pt; 
+      color: #1f2937; 
+      max-width: 60%;
+    }
+    .recipient-details strong { color: #1e3a8a; }
+    .subject { 
+      font-size: 14pt; 
+      font-weight: 600; 
+      color: #1e3a8a; 
+      margin: 25px 0 15px;
+      border-left: 4px solid #dc2626;
+      padding-left: 15px;
+    }
+    .greeting { font-size: 12pt; margin-bottom: 20px; }
+    .content { 
+      font-size: 12pt; 
+      color: #1f2937; 
+      line-height: 1.7;
+      margin-bottom: 40px;
+    }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; margin-bottom: 8px; font-weight: 500; color: #374151; }
+    .form-group input, .form-group textarea, .form-group select { 
+      width: 100%; 
+      padding: 12px; 
+      border: 2px solid #e5e7eb; 
+      border-radius: 8px; 
+      font-size: 14px; 
+      transition: border-color 0.3s;
+      font-family: inherit;
+    }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+      outline: none; 
+      border-color: #1e3a8a; 
+      box-shadow: 0 0 0 3px rgba(30,58,138,0.1);
+    }
+    .btn { 
+      background: #1e3a8a; 
+      color: white; 
+      border: none; 
+      padding: 14px 28px; 
+      border-radius: 8px; 
+      font-weight: 600; 
+      cursor: pointer; 
+      font-size: 16px;
+      transition: all 0.3s;
+    }
+    .btn:hover { background: #1e40af; transform: translateY(-1px); }
+    .btn-secondary { background: #6b7280; }
+    .btn-secondary:hover { background: #4b5563; }
+    .footer { 
+      position: absolute; 
+      bottom: 15mm; 
+      left: 18mm; 
+      right: 18mm; 
+      font-size: 10px; 
+      color: #6b7280; 
+      border-top: 1px solid #d1d5db; 
+      padding-top: 8px;
+      line-height: 1.3;
+    }
+    .info-box {
+      margin-top: 20px; 
+      padding: 15px; 
+      background: #f3f4f6; 
+      border-radius: 8px; 
+      font-size: 12px;
+    }
+    @media print { 
+      body { background: none; padding: 0; } 
+      .container, .form-section { display: none; }
+      .page { box-shadow: none; margin: 0; padding: 20mm 18mm; }
+    }
+    @media (max-width: 768px) { 
+      .container { flex-direction: column; }
+      .page { width: 100%; padding: 15mm 12mm; }
+      .header { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- FORM SECTION -->
+    <div class="form-section">
+      <h2>📄 Letter Generator</h2>
+      
+      <form id="letterForm">
+        <div class="form-group">
+          <label>Recipient Name *</label>
+          <input type="text" id="recipientName" required placeholder="Mr. John Doe">
+        </div>
+        
+        <div class="form-group">
+          <label>Designation</label>
+          <input type="text" id="designation" placeholder="Project Manager">
+        </div>
+        
+        <div class="form-group">
+          <label>Company Name</label>
+          <input type="text" id="companyName" placeholder="ABC Electricals Pvt. Ltd.">
+        </div>
+        
+        <div class="form-group">
+          <label>Address Line 1</label>
+          <input type="text" id="address1" placeholder="Plot No. 123, Industrial Area">
+        </div>
+        
+        <div class="form-group">
+          <label>Address Line 2</label>
+          <input type="text" id="address2" placeholder="Near Highway, Chinchwad">
+        </div>
+        
+        <div class="form-group">
+          <label>Subject *</label>
+          <input type="text" id="subject" required placeholder="Official Communication">
+        </div>
+        
+        <div class="form-group">
+          <label>Letter Body</label>
+          <textarea id="letterBody" rows="8" placeholder="Dear Sir/Madam,&#10;&#10;Enter your letter content here..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn">✨ Generate & Preview</button>
+      </form>
+      
+      <div class="info-box">
+        <strong>💡 Tip:</strong> Fill form → Preview updates → Click "Print PDF" → Save as PDF
+      </div>
+    </div>
+
+    <!-- PREVIEW SECTION -->
+    <div class="preview-section">
+      <div class="page" id="previewPage">
+        <header class="header">
+          <!-- LOGO ON LEFT -->
+          <div class="logo-container">
+            <img src="https://shindegroups.com/img/logo.png" alt="Shinde Electricals Logo" class="logo-img">
+          </div>
+          
+          <!-- COMPANY NAME & INFO IN CENTER/RIGHT -->
+          <div class="logo-section">
+            <h1 class="logo-text">SHINDE ELECTRICALS</h1>
+            <div class="tagline">ISO Certified Panel Manufacturing</div>
+          </div>
+          
+          <div class="company-info">
+            Est. 2011 | Pune, Maharashtra<br>
+            Control Panels | Automation | HT/LT Solutions
+          </div>
+        </header>
+        
+        <div class="recipient-section" id="recipientPreview">
+          <div class="recipient-details">
+            To,<br>
+            <strong id="previewRecipientName">Recipient Name</strong><br>
+            <span id="previewDesignation">Designation</span><br>
+            <span id="previewCompanyName">Company Name</span><br>
+            <span id="previewAddress1">Address Line 1</span><br>
+            <span id="previewAddress2">Address Line 2</span><br>
+            Pune, Maharashtra
+          </div>
+        </div>
+        
+        <div class="subject" id="previewSubject">Subject: Official Communication</div>
+        <div class="greeting">Dear Sir/Madam,</div>
+        
+        <main class="content" id="previewContent">
+          This is a sample letter. Fill the form on the left to customize this preview instantly.
+        </main>
+        
+        <footer class="footer">
+          Sai Industrial Estate, Sr. No. [Update Plot No.], Pune, Maharashtra 411041 | 
+          <a href="tel:+919975644816" style="color: #1e3a8a; text-decoration: none;">+91 997 564 4816</a> | 
+          <a href="mailto:info@shindeelectricals.com" style="color: #1e3a8a; text-decoration: none;">info@shindeelectricals.com</a><br>
+          <strong>www.shindegroups.com</strong> | ISO 9001:2015 Certified | Serving Electrical & Automation Industry
+        </footer>
+      </div>
+      
+      <div style="text-align: center; margin-top: 20px;">
+        <button class="btn" onclick="window.print()">🖨️ Print/Save PDF</button>
+        <button class="btn btn-secondary" onclick="resetForm()" style="margin-left: 10px;">🔄 Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('letterForm');
+    const previewElements = {
+      recipientName: document.getElementById('previewRecipientName'),
+      designation: document.getElementById('previewDesignation'),
+      companyName: document.getElementById('previewCompanyName'),
+      address1: document.getElementById('previewAddress1'),
+      address2: document.getElementById('previewAddress2'),
+      subject: document.getElementById('previewSubject'),
+      content: document.getElementById('previewContent'),
+      letterBody: document.getElementById('letterBody')
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      updatePreview();
+    });
+
+    // Live preview update
+    ['recipientName', 'designation', 'companyName', 'address1', 'address2', 'subject'].forEach(id => {
+      document.getElementById(id).addEventListener('input', updatePreview);
+    });
+
+    document.getElementById('letterBody').addEventListener('input', updatePreview);
+
+    function updatePreview() {
+      previewElements.recipientName.textContent = document.getElementById('recipientName').value || 'Recipient Name';
+      previewElements.designation.textContent = document.getElementById('designation').value || 'Designation';
+      previewElements.companyName.textContent = document.getElementById('companyName').value || 'Company Name';
+      previewElements.address1.textContent = document.getElementById('address1').value || 'Address Line 1';
+      previewElements.address2.textContent = document.getElementById('address2').value || 'Address Line 2';
+      previewElements.subject.textContent = `Subject: ${document.getElementById('subject').value || 'Official Communication'}`;
+      
+      const letterBodyValue = document.getElementById('letterBody').value || 
+        'This is a sample letter. Fill the form on the left to customize this preview instantly.';
+      previewElements.content.textContent = letterBodyValue;
+    }
+
+    function resetForm() {
+      document.getElementById('letterForm').reset();
+      updatePreview();
+    }
+
+    // Initial preview
+    updatePreview();
+  </script>
+</body>
+</html>
