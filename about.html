@@ -487,7 +487,7 @@
 
     <!-- ===== WhatsApp Floating Chat Widget ===== -->
     <style>
-        .wa-widget { position:fixed; bottom:28px; left:28px; z-index:9999; font-family:'Inter',sans-serif; }
+        .wa-widget{position:fixed;bottom:28px;left:28px;z-index:9999;font-family:"Inter",sans-serif}
         .wa-bubble {
             background:#fff; border-radius:16px; padding:16px 18px;
             box-shadow:0 8px 32px rgba(0,0,0,.15); margin-bottom:12px;
@@ -587,208 +587,76 @@
     </script>
     <!-- ===== End WhatsApp Widget ===== -->
 
+    
     <!-- ===== Owner Contact Popup ===== -->
     <style>
-        .oc-overlay {
-            position:fixed; inset:0; background:rgba(10,15,30,.65);
-            backdrop-filter:blur(6px); z-index:99999;
-            display:flex; align-items:center; justify-content:center;
-            padding:16px; opacity:0; animation:ocFadeIn .4s .5s forwards;
-        }
-        @keyframes ocFadeIn { to { opacity:1; } }
-        .oc-modal {
-            background:#fff; border-radius:24px; max-width:420px; width:100%;
-            box-shadow:0 32px 80px rgba(0,0,0,.25);
-            overflow:hidden; transform:translateY(30px) scale(.97);
-            animation:ocSlideUp .4s .5s cubic-bezier(.16,1,.3,1) forwards;
-        }
-        @keyframes ocSlideUp { to { transform:translateY(0) scale(1); } }
-
-        /* Header banner */
-        .oc-header {
-            background:linear-gradient(135deg,#0f172a 0%,#1e3a5f 60%,#0d6efd 100%);
-            padding:32px 28px 24px; text-align:center; position:relative;
-        }
-        .oc-close {
-            position:absolute; top:14px; right:16px;
-            background:rgba(255,255,255,.12); border:none; border-radius:50%;
-            width:32px; height:32px; color:#fff; cursor:pointer; font-size:18px;
-            display:flex; align-items:center; justify-content:center;
-            transition:background .2s;
-        }
-        .oc-close:hover { background:rgba(255,255,255,.25); }
-        .oc-avatar-wrap { position:relative; display:inline-block; margin-bottom:14px; }
-        .oc-avatar {
-            width:88px; height:88px; border-radius:50%;
-            background:linear-gradient(135deg,#25d366,#0d6efd);
-            display:flex; align-items:center; justify-content:center;
-            font-size:36px; font-weight:800; color:#fff;
-            border:4px solid rgba(255,255,255,.25);
-            margin:0 auto;
-        }
-        .oc-online {
-            position:absolute; bottom:4px; right:4px;
-            width:20px; height:20px; border-radius:50%;
-            background:#22c55e; border:3px solid #fff;
-        }
-        .oc-header h3 { color:#fff; font-size:1.3rem; font-weight:800; margin:0 0 4px; }
-        .oc-header p  { color:#94a3b8; font-size:13px; margin:0; }
-        .oc-tag {
-            display:inline-flex; align-items:center; gap:6px;
-            background:rgba(13,110,253,.2); border:1px solid rgba(13,110,253,.35);
-            color:#60a5fa; border-radius:50px; padding:4px 14px;
-            font-size:11px; font-weight:700; letter-spacing:.5px;
-            margin-top:10px;
-        }
-
-        /* Body */
-        .oc-body { padding:24px 28px; }
-        .oc-info-row {
-            display:flex; align-items:center; gap:14px;
-            padding:12px 0; border-bottom:1px solid #f1f5f9;
-        }
-        .oc-info-row:last-child { border-bottom:none; }
-        .oc-info-icon {
-            width:42px; height:42px; border-radius:12px;
-            display:flex; align-items:center; justify-content:center;
-            font-size:16px; flex-shrink:0;
-        }
-        .oc-info-icon.blue  { background:#eff6ff; color:#2563eb; }
-        .oc-info-icon.green { background:#f0fdf4; color:#16a34a; }
-        .oc-info-icon.amber { background:#fffbeb; color:#d97706; }
-        .oc-info-label { font-size:11px; color:#94a3b8; font-weight:600; letter-spacing:.5px; text-transform:uppercase; }
-        .oc-info-value { font-size:14px; font-weight:700; color:#0f172a; margin-top:1px; }
-
-        /* Action buttons */
-        .oc-actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:0 28px 28px; }
-        .oc-btn {
-            display:flex; align-items:center; justify-content:center; gap:8px;
-            padding:13px; border-radius:14px; font-weight:700; font-size:14px;
-            text-decoration:none; border:none; cursor:pointer; transition:all .2s;
-        }
-        .oc-btn-call {
-            background:linear-gradient(135deg,#2563eb,#0d6efd);
-            color:#fff; box-shadow:0 6px 20px rgba(13,110,253,.35);
-        }
-        .oc-btn-call:hover {
-            color:#fff; transform:translateY(-2px);
-            box-shadow:0 10px 28px rgba(13,110,253,.45);
-        }
-        .oc-btn-wa {
-            background:linear-gradient(135deg,#128c7e,#25d366);
-            color:#fff; box-shadow:0 6px 20px rgba(37,211,102,.35);
-        }
-        .oc-btn-wa:hover {
-            color:#fff; transform:translateY(-2px);
-            box-shadow:0 10px 28px rgba(37,211,102,.45);
-        }
-        .oc-btn svg { width:18px; height:18px; fill:currentColor; }
-        .oc-skip {
-            display:block; text-align:center;
-            font-size:12px; color:#94a3b8; margin-bottom:20px;
-            cursor:pointer; background:none; border:none; width:100%;
-            transition:color .2s;
-        }
-        .oc-skip:hover { color:#374151; }
-        .oc-skip span { text-decoration:underline; text-underline-offset:3px; }
-
-        @media(max-width:480px){
-            .oc-actions { grid-template-columns:1fr; }
-            .oc-header { padding:24px 20px 18px; }
-            .oc-body, .oc-actions { padding-left:20px; padding-right:20px; }
-        }
+        .oc-overlay{position:fixed;inset:0;background:rgba(10,15,30,.55);backdrop-filter:blur(4px);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;animation:ocFadeIn .35s .4s forwards}
+        @keyframes ocFadeIn{to{opacity:1}}
+        .oc-modal{background:#fff;border-radius:20px;width:100%;max-width:340px;box-shadow:0 24px 60px rgba(0,0,0,.2);overflow:hidden;transform:translateY(20px) scale(.96);animation:ocUp .35s .4s cubic-bezier(.16,1,.3,1) forwards}
+        @keyframes ocUp{to{transform:translateY(0) scale(1)}}
+        .oc-top{background:linear-gradient(135deg,#0f172a,#1e40af);padding:20px 20px 16px;display:flex;align-items:center;gap:14px;position:relative}
+        .oc-close{position:absolute;top:10px;right:12px;background:rgba(255,255,255,.12);border:none;border-radius:50%;width:26px;height:26px;color:#fff;cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center;transition:.2s}
+        .oc-close:hover{background:rgba(255,255,255,.25)}
+        .oc-av{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#1d4ed8,#25d366);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:#fff;flex-shrink:0;border:2px solid rgba(255,255,255,.2);position:relative}
+        .oc-dot{position:absolute;bottom:1px;right:1px;width:13px;height:13px;border-radius:50%;background:#22c55e;border:2px solid #fff}
+        .oc-top-info h4{color:#fff;font-size:15px;font-weight:700;margin:0 0 3px}
+        .oc-top-info p{color:#93c5fd;font-size:12px;margin:0}
+        .oc-tag{display:inline-flex;align-items:center;gap:5px;background:rgba(34,197,94,.2);border:1px solid rgba(34,197,94,.3);color:#86efac;border-radius:50px;padding:2px 10px;font-size:10px;font-weight:700;margin-top:5px}
+        .oc-details{padding:14px 18px;display:flex;flex-direction:column;gap:8px}
+        .oc-row{display:flex;align-items:center;gap:10px}
+        .oc-ic{width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0}
+        .oc-ic.bl{background:#eff6ff;color:#2563eb}
+        .oc-ic.am{background:#fffbeb;color:#d97706}
+        .oc-ic.gn{background:#f0fdf4;color:#16a34a}
+        .oc-row span{font-size:13px;color:#1e293b;font-weight:500}
+        .oc-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 18px 16px}
+        .oc-btn{display:flex;align-items:center;justify-content:center;gap:6px;padding:11px;border-radius:12px;font-weight:700;font-size:13px;text-decoration:none;border:none;cursor:pointer;transition:all .2s}
+        .oc-bc{background:linear-gradient(135deg,#1d4ed8,#2563eb);color:#fff;box-shadow:0 4px 14px rgba(37,99,235,.35)}
+        .oc-bc:hover{color:#fff;transform:translateY(-1px);box-shadow:0 7px 20px rgba(37,99,235,.45)}
+        .oc-bw{background:linear-gradient(135deg,#128c7e,#25d366);color:#fff;box-shadow:0 4px 14px rgba(37,211,102,.3)}
+        .oc-bw:hover{color:#fff;transform:translateY(-1px);box-shadow:0 7px 20px rgba(37,211,102,.4)}
+        .oc-btn svg{width:15px;height:15px;fill:currentColor}
+        .oc-skip{display:block;text-align:center;font-size:11px;color:#94a3b8;padding:0 0 14px;border:none;background:none;width:100%;cursor:pointer;transition:.2s}
+        .oc-skip:hover{color:#475569}
     </style>
-
-    <div class="oc-overlay" id="ocOverlay" role="dialog" aria-modal="true" aria-label="Contact Owner">
+    <div class="oc-overlay" id="ocOverlay" role="dialog" aria-modal="true">
         <div class="oc-modal">
-            <div class="oc-header">
-                <button class="oc-close" onclick="closeOcPopup()" aria-label="Close">&times;</button>
-                <div class="oc-avatar-wrap">
-                    <div class="oc-avatar">S</div>
-                    <span class="oc-online"></span>
-                </div>
-                <h3>Shyam Shinde</h3>
-                <p>Owner &amp; Managing Director</p>
-                <span class="oc-tag">
-                    <i style="width:7px;height:7px;border-radius:50%;background:#22c55e;display:inline-block;"></i>
-                    Available Now
-                </span>
-            </div>
-
-            <div class="oc-body">
-                <div class="oc-info-row">
-                    <div class="oc-info-icon blue"><i class="fa fa-building"></i></div>
-                    <div>
-                        <div class="oc-info-label">Company</div>
-                        <div class="oc-info-value">Shinde Groups</div>
-                    </div>
-                </div>
-                <div class="oc-info-row">
-                    <div class="oc-info-icon blue"><i class="fa fa-phone-alt"></i></div>
-                    <div>
-                        <div class="oc-info-label">Phone</div>
-                        <div class="oc-info-value">+91 997 564 4816</div>
-                    </div>
-                </div>
-                <div class="oc-info-row">
-                    <div class="oc-info-icon amber"><i class="fa fa-envelope"></i></div>
-                    <div>
-                        <div class="oc-info-label">Email</div>
-                        <div class="oc-info-value">shyam@shindegroups.com</div>
-                    </div>
-                </div>
-                <div class="oc-info-row">
-                    <div class="oc-info-icon green"><i class="fa fa-map-marker-alt"></i></div>
-                    <div>
-                        <div class="oc-info-label">Location</div>
-                        <div class="oc-info-value">Narhe, Pune - 411041</div>
-                    </div>
+            <div class="oc-top">
+                <button class="oc-close" onclick="closeOcPopup()">&times;</button>
+                <div class="oc-av">S<span class="oc-dot"></span></div>
+                <div class="oc-top-info">
+                    <h4>Shyam Shinde</h4>
+                    <p>Owner &amp; MD, Shinde Groups</p>
+                    <span class="oc-tag"><i style="width:6px;height:6px;border-radius:50%;background:#22c55e;display:inline-block"></i> Available Now</span>
                 </div>
             </div>
-
-            <div class="oc-actions">
-                <a href="tel:+919975644816" class="oc-btn oc-btn-call" onclick="closeOcPopup()">
+            <div class="oc-details">
+                <div class="oc-row"><div class="oc-ic bl"><i class="fa fa-phone-alt"></i></div><span>+91 997 564 4816</span></div>
+                <div class="oc-row"><div class="oc-ic am"><i class="fa fa-envelope"></i></div><span>shyam@shindegroups.com</span></div>
+                <div class="oc-row"><div class="oc-ic gn"><i class="fa fa-map-marker-alt"></i></div><span>Narhe, Pune – 411041</span></div>
+            </div>
+            <div class="oc-btns">
+                <a href="tel:+919975644816" class="oc-btn oc-bc" onclick="closeOcPopup()">
                     <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
                     Call Now
                 </a>
-                <a href="https://wa.me/919975644816?text=Hello%20Shyam%20ji%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20know%20more%20about%20Shinde%20Groups." target="_blank" class="oc-btn oc-btn-wa" onclick="closeOcPopup()">
+                <a href="https://wa.me/919975644816?text=Hello%20Shyam%20ji%2C%20I%20visited%20Shinde%20Groups%20website%20and%20want%20to%20know%20more." target="_blank" class="oc-btn oc-bw" onclick="closeOcPopup()">
                     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                     WhatsApp
                 </a>
             </div>
-            <button class="oc-skip" onclick="closeOcPopup()">
-                <span>Continue browsing website</span> &rarr;
-            </button>
+            <button class="oc-skip" onclick="closeOcPopup()">Continue browsing &rarr;</button>
         </div>
     </div>
-
     <script>
         (function(){
-            // Show once per day
-            var shown = localStorage.getItem('oc_shown');
-            var today = new Date().toDateString();
-            if (shown === today) {
-                document.getElementById('ocOverlay').style.display = 'none';
-                return;
-            }
-            // Close on overlay click (outside modal)
-            document.getElementById('ocOverlay').addEventListener('click', function(e){
-                if (e.target === this) closeOcPopup();
-            });
-            // Close on ESC key
-            document.addEventListener('keydown', function(e){
-                if (e.key === 'Escape') closeOcPopup();
-            });
+            var shown=localStorage.getItem('oc_shown'),today=new Date().toDateString();
+            if(shown===today){document.getElementById('ocOverlay').style.display='none';return;}
+            document.getElementById('ocOverlay').addEventListener('click',function(e){if(e.target===this)closeOcPopup();});
+            document.addEventListener('keydown',function(e){if(e.key==='Escape')closeOcPopup();});
         })();
-        function closeOcPopup() {
-            var el = document.getElementById('ocOverlay');
-            el.style.transition = 'opacity .3s';
-            el.style.opacity = '0';
-            setTimeout(function(){ el.style.display = 'none'; }, 300);
-            localStorage.setItem('oc_shown', new Date().toDateString());
-        }
+        function closeOcPopup(){var el=document.getElementById('ocOverlay');el.style.transition='opacity .25s';el.style.opacity='0';setTimeout(function(){el.style.display='none';},250);localStorage.setItem('oc_shown',new Date().toDateString());}
     </script>
-    <!-- ===== End Owner Contact Popup ===== -->
-</body>
+    <!-- ===== End Owner Contact Popup ===== --></body>
 
 </html>
