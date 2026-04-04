@@ -3,338 +3,767 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Shinde Groups - Power Control Center Panels</title>
+    <title>Careers at Shinde Groups | Join Our Team</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta name="description" content="Join Shinde Groups – an ISO certified automation company in Pune. Explore exciting career opportunities in control panel manufacturing, SCADA development, and more.">
+    <meta name="keywords" content="careers Shinde Groups, jobs Pune, automation jobs, SCADA developer, accountant jobs Pune">
 
     <!-- Favicon -->
     <link href="assets/img/favicon.png" rel="icon">
 
-    <!-- Google Web Fonts -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600:700&family=Ubuntu:wght@400;500&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Barlow:wght@600;700&display=swap" rel="stylesheet">
 
-    <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
-    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
-    <!-- Libraries Stylesheet -->
-    <link href="assets/lib/animate/animate.min.css" rel="stylesheet">
-    <link href="assets/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="assets/lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
-    <!-- Customized Bootstrap Stylesheet -->
+    <!-- Bootstrap -->
     <link href="assets/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Template Stylesheet -->
-    <link href="assets/css/style.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0d6efd;
+            --primary-dark: #0a58ca;
+            --accent: #f97316;
+            --dark: #0f172a;
+            --dark2: #1e293b;
+            --muted: #64748b;
+            --light-bg: #f8fafc;
+            --card-bg: #ffffff;
+            --border: #e2e8f0;
+            --success: #22c55e;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--light-bg);
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        /* ── TOPBAR ── */
+        .topbar {
+            background: var(--dark);
+            padding: 10px 0;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+        .topbar a { color: #94a3b8; text-decoration: none; transition: color .2s; }
+        .topbar a:hover { color: #fff; }
+        .topbar .social-icon {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 28px; height: 28px; border-radius: 50%;
+            background: rgba(255,255,255,.08); color: #94a3b8;
+            margin-left: 6px; transition: all .2s; font-size: 12px;
+        }
+        .topbar .social-icon:hover { background: var(--primary); color: #fff; }
+
+        /* ── NAVBAR ── */
+        .navbar {
+            background: #fff;
+            box-shadow: 0 1px 20px rgba(0,0,0,.08);
+            padding: 0;
+        }
+        .navbar-brand img { height: 48px; }
+        .navbar .nav-link {
+            color: var(--dark2) !important;
+            font-weight: 500; font-size: 14px;
+            padding: 28px 18px !important;
+            position: relative; transition: color .2s;
+        }
+        .navbar .nav-link::after {
+            content: ''; position: absolute; bottom: 0; left: 18px; right: 18px;
+            height: 3px; background: var(--primary); border-radius: 3px 3px 0 0;
+            transform: scaleX(0); transition: transform .2s;
+        }
+        .navbar .nav-link:hover::after,
+        .navbar .nav-link.active::after { transform: scaleX(1); }
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active { color: var(--primary) !important; }
+        .btn-nav-cta {
+            background: var(--primary); color: #fff !important;
+            padding: 10px 26px !important; border-radius: 6px;
+            font-weight: 600; font-size: 14px; margin: auto 20px;
+            transition: all .2s;
+        }
+        .btn-nav-cta:hover { background: var(--primary-dark); transform: translateY(-1px); }
+
+        /* ── HERO ── */
+        .careers-hero {
+            background: linear-gradient(135deg, var(--dark) 0%, #1e3a5f 50%, #0d6efd22 100%);
+            position: relative;
+            padding: 100px 0 80px;
+            overflow: hidden;
+        }
+        .careers-hero::before {
+            content: '';
+            position: absolute; inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230d6efd' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .careers-hero .badge-tag {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: rgba(13,110,253,.2); border: 1px solid rgba(13,110,253,.4);
+            color: #60a5fa; border-radius: 50px; padding: 6px 16px;
+            font-size: 13px; font-weight: 600; letter-spacing: .5px;
+            margin-bottom: 20px;
+        }
+        .careers-hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 800; color: #fff;
+            line-height: 1.15; margin-bottom: 20px;
+        }
+        .careers-hero h1 span { color: #60a5fa; }
+        .careers-hero p {
+            color: #94a3b8; font-size: 1.1rem;
+            max-width: 520px; line-height: 1.75; margin-bottom: 36px;
+        }
+        .hero-stats {
+            display: flex; gap: 40px; flex-wrap: wrap;
+        }
+        .hero-stat { text-align: center; }
+        .hero-stat .num { font-size: 2rem; font-weight: 800; color: #fff; }
+        .hero-stat .lbl { font-size: 12px; color: #94a3b8; letter-spacing: .5px; text-transform: uppercase; }
+        .hero-visual {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+        }
+        .hero-card {
+            background: rgba(255,255,255,.07);
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 16px; padding: 24px;
+            backdrop-filter: blur(10px);
+            transition: transform .3s;
+        }
+        .hero-card:hover { transform: translateY(-4px); }
+        .hero-card:nth-child(2) { margin-top: 24px; }
+        .hero-card i { font-size: 28px; color: #60a5fa; margin-bottom: 12px; display: block; }
+        .hero-card h5 { color: #fff; font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+        .hero-card p { color: #94a3b8; font-size: 13px; margin: 0; }
+
+        /* ── WHY JOIN ── */
+        .section-label {
+            display: inline-block;
+            background: #eff6ff; color: var(--primary);
+            font-size: 12px; font-weight: 700; letter-spacing: 1.5px;
+            text-transform: uppercase; padding: 6px 16px; border-radius: 50px;
+            margin-bottom: 12px;
+        }
+        .section-title { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; color: var(--dark); }
+        .section-title span { color: var(--primary); }
+        .perk-card {
+            background: #fff; border-radius: 16px;
+            border: 1px solid var(--border);
+            padding: 30px 24px; transition: all .3s;
+            position: relative; overflow: hidden;
+        }
+        .perk-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0;
+            height: 4px; background: linear-gradient(90deg, var(--primary), #60a5fa);
+            transform: scaleX(0); transform-origin: left; transition: transform .3s;
+        }
+        .perk-card:hover { box-shadow: 0 20px 60px rgba(13,110,253,.12); transform: translateY(-4px); }
+        .perk-card:hover::before { transform: scaleX(1); }
+        .perk-icon {
+            width: 56px; height: 56px; border-radius: 14px;
+            background: #eff6ff; display: flex; align-items: center;
+            justify-content: center; margin-bottom: 18px;
+            font-size: 22px; color: var(--primary);
+        }
+        .perk-card h5 { font-weight: 700; font-size: 16px; margin-bottom: 8px; }
+        .perk-card p { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
+
+        /* ── JOB CARDS ── */
+        .jobs-section { background: var(--dark); padding: 80px 0; }
+        .jobs-section .section-label { background: rgba(13,110,253,.15); }
+        .jobs-section .section-title { color: #fff; }
+        .jobs-section .section-title span { color: #60a5fa; }
+        .job-card {
+            background: rgba(255,255,255,.04);
+            border: 1px solid rgba(255,255,255,.1);
+            border-radius: 20px; padding: 32px;
+            transition: all .3s; position: relative; overflow: hidden;
+        }
+        .job-card::before {
+            content: ''; position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(135deg, rgba(13,110,253,.08), transparent);
+            opacity: 0; transition: opacity .3s;
+        }
+        .job-card:hover { border-color: rgba(13,110,253,.5); transform: translateY(-4px); }
+        .job-card:hover::before { opacity: 1; }
+        .job-badge {
+            display: inline-flex; align-items: center; gap: 6px;
+            background: rgba(13,110,253,.15); color: #60a5fa;
+            border-radius: 50px; padding: 4px 14px; font-size: 12px;
+            font-weight: 600; margin-bottom: 16px;
+        }
+        .job-card h3 { color: #fff; font-size: 1.35rem; font-weight: 700; margin-bottom: 10px; }
+        .job-meta { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+        .job-meta-item { display: flex; align-items: center; gap: 6px; color: #94a3b8; font-size: 13px; }
+        .job-meta-item i { color: #60a5fa; font-size: 12px; }
+        .skill-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+        .skill-tag {
+            background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1);
+            color: #cbd5e1; border-radius: 6px; padding: 4px 12px; font-size: 12px;
+        }
+        .job-responsibilities { margin-bottom: 24px; }
+        .job-responsibilities h6 { color: #94a3b8; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 12px; }
+        .job-responsibilities ul { list-style: none; padding: 0; }
+        .job-responsibilities ul li {
+            color: #cbd5e1; font-size: 14px; padding: 5px 0;
+            display: flex; align-items: flex-start; gap: 10px;
+        }
+        .job-responsibilities ul li::before {
+            content: ''; width: 6px; height: 6px; border-radius: 50%;
+            background: #60a5fa; flex-shrink: 0; margin-top: 7px;
+        }
+        .btn-apply {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: var(--primary); color: #fff;
+            border: none; border-radius: 10px; padding: 12px 24px;
+            font-weight: 600; font-size: 14px; cursor: pointer;
+            transition: all .2s; text-decoration: none;
+        }
+        .btn-apply:hover { background: var(--primary-dark); color: #fff; transform: translateY(-1px); box-shadow: 0 8px 24px rgba(13,110,253,.35); }
+        .job-card-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.08); }
+        .job-contact { display: flex; align-items: center; gap: 10px; }
+        .job-contact a { color: #60a5fa; font-size: 13px; text-decoration: none; }
+        .job-contact a:hover { color: #fff; }
+
+        /* ── APPLY FORM ── */
+        .apply-section { padding: 80px 0; background: var(--light-bg); }
+        .apply-card {
+            background: #fff; border-radius: 24px;
+            border: 1px solid var(--border);
+            box-shadow: 0 20px 60px rgba(0,0,0,.06);
+            overflow: hidden;
+        }
+        .apply-card-left {
+            background: linear-gradient(135deg, var(--dark) 0%, #1e3a5f 100%);
+            padding: 50px 40px; height: 100%;
+        }
+        .apply-card-left h2 { color: #fff; font-size: 1.8rem; font-weight: 800; margin-bottom: 16px; }
+        .apply-card-left p { color: #94a3b8; font-size: 15px; line-height: 1.7; margin-bottom: 32px; }
+        .apply-info-item { display: flex; gap: 14px; margin-bottom: 20px; }
+        .apply-info-icon {
+            width: 42px; height: 42px; border-radius: 10px;
+            background: rgba(255,255,255,.1);
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0; color: #60a5fa; font-size: 16px;
+        }
+        .apply-info-item h6 { color: #fff; font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+        .apply-info-item p { color: #94a3b8; font-size: 13px; margin: 0; }
+        .apply-card-right { padding: 50px 40px; }
+        .form-label { font-weight: 600; font-size: 13px; color: var(--dark2); margin-bottom: 6px; }
+        .form-control, .form-select {
+            border: 1.5px solid var(--border); border-radius: 10px;
+            padding: 12px 16px; font-size: 14px; color: var(--dark);
+            transition: border-color .2s, box-shadow .2s;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(13,110,253,.12);
+            outline: none;
+        }
+        .form-control::placeholder { color: #94a3b8; }
+        textarea.form-control { resize: vertical; min-height: 100px; }
+        .btn-submit {
+            width: 100%; background: var(--primary); color: #fff;
+            border: none; border-radius: 10px; padding: 14px;
+            font-weight: 700; font-size: 15px; cursor: pointer;
+            transition: all .2s; display: flex; align-items: center; justify-content: center; gap: 8px;
+        }
+        .btn-submit:hover { background: var(--primary-dark); box-shadow: 0 8px 24px rgba(13,110,253,.35); }
+        #submit-success, #submit-error { display: none; border-radius: 10px; padding: 14px; text-align: center; font-weight: 600; margin-top: 12px; }
+        #submit-success { background: #f0fdf4; color: #16a34a; border: 1px solid #bbf7d0; }
+        #submit-error { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+
+        /* ── FOOTER ── */
+        .site-footer { background: var(--dark); padding: 60px 0 0; }
+        .site-footer h5 { color: #fff; font-weight: 700; margin-bottom: 20px; font-size: 15px; }
+        .site-footer p, .site-footer a { color: #64748b; font-size: 14px; }
+        .site-footer a { text-decoration: none; display: block; margin-bottom: 8px; transition: color .2s; }
+        .site-footer a:hover { color: #60a5fa; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,.06); margin-top: 40px; padding: 20px 0; }
+        .footer-bottom p { color: #475569; font-size: 13px; margin: 0; }
+        .footer-social a {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 36px; height: 36px; border-radius: 10px;
+            background: rgba(255,255,255,.06); color: #64748b;
+            margin-right: 8px; transition: all .2s; font-size: 14px;
+        }
+        .footer-social a:hover { background: var(--primary); color: #fff; }
+
+        /* ── BACK TO TOP ── */
+        .back-to-top {
+            position: fixed; bottom: 28px; right: 28px; z-index: 999;
+            width: 44px; height: 44px; border-radius: 12px;
+            background: var(--primary); color: #fff;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 8px 24px rgba(13,110,253,.4);
+            opacity: 0; visibility: hidden; transition: all .3s;
+            text-decoration: none;
+        }
+        .back-to-top.visible { opacity: 1; visibility: visible; }
+        .back-to-top:hover { background: var(--primary-dark); color: #fff; transform: translateY(-3px); }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 768px) {
+            .careers-hero { padding: 60px 0; }
+            .hero-visual { display: none; }
+            .apply-card-left { padding: 32px 24px; }
+            .apply-card-right { padding: 32px 24px; }
+            .hero-stats { gap: 24px; }
+        }
+    </style>
 </head>
 
 <body>
-    <!-- Spinner Start -->
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
-            <span class="sr-only">Loading...</span>
-        </div>
-    </div>
-    <!-- Spinner End -->
 
-
-     <!-- Topbar Start -->
-    <div class="container-fluid bg-light p-0">
-        <div class="row gx-0 d-none d-lg-flex">
-            <div class="col-lg-7 px-5 text-start">
-                <div class="h-100 d-inline-flex align-items-center py-3 me-4">
-                    <small class="fa fa-envelope text-primary me-2"></small>
-                    <small>shyam@shindegroups.com</small>
-                </div>
-                <div class="h-100 d-inline-flex align-items-center py-3">
-                    <small class="fa fa-phone-alt text-primary me-2"></small>
-                    <small>+91 997 564 4816</small>
-                </div>
+    <!-- Topbar -->
+    <div class="topbar d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex gap-4">
+                <a href="mailto:shyam@shindegroups.com"><i class="fa fa-envelope me-1"></i> shyam@shindegroups.com</a>
+                <a href="tel:+919975644816"><i class="fa fa-phone-alt me-1"></i> +91 997 564 4816</a>
             </div>
-            <div class="col-lg-5 px-5 text-end">
-                <div class="h-100 d-inline-flex align-items-center">
-                    <a class="btn btn-sm-square bg-white text-primary me-1" href="javascript:void(0);"><i class="fab fa-facebook-f"></i></a>
-                    <a class="btn btn-sm-square bg-white text-primary me-1" href="javascript:void(0);"><i class="fab fa-twitter"></i></a>
-                    <a class="btn btn-sm-square bg-white text-primary me-1" href="javascript:void(0);"><i class="fab fa-linkedin-in"></i></a>
-                    <a class="btn btn-sm-square bg-white text-primary me-0" href="javascript:void(0);"><i class="fab fa-instagram"></i></a>
-                </div>
+            <div>
+                <a class="social-icon" href="https://www.facebook.com/shyam.shinde.104" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a class="social-icon" href="https://www.linkedin.com/in/shyam-shinde-398aa072/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a class="social-icon" href="https://www.instagram.com/shindegroups/" target="_blank"><i class="fab fa-instagram"></i></a>
             </div>
         </div>
     </div>
-    <!-- Topbar End -->
 
-    <!-- Navbar Start -->
-    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
-        <a href="https://shindegroups.com" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
-        <img src="assets/img/logo.png" alt="shindegroup" style="width: 188px;">
-        </a>
-        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav ms-auto p-4 p-lg-0">
-                <a href="https://shindegroups.com" class="nav-item nav-link">Home</a>
-                <a href="about" class="nav-item nav-link">About</a>
-                <a href="products" class="nav-item nav-link">Products</a>
-                <a href="contact" class="nav-item nav-link active">Contact</a>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="https://shindegroups.com">
+                <img src="assets/img/logo.png" alt="Shinde Groups">
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <div class="navbar-nav ms-auto">
+                    <a href="https://shindegroups.com" class="nav-link">Home</a>
+                    <a href="https://shindegroups.com/about" class="nav-link">About</a>
+                    <a href="https://shindegroups.com/products" class="nav-link">Products</a>
+                    <a href="https://shindegroups.com/contact" class="nav-link">Contact</a>
+                    <a href="#" class="nav-link active">Careers</a>
+                </div>
+                <a href="#apply-now" class="btn-nav-cta">Apply Now <i class="fa fa-arrow-right ms-1"></i></a>
             </div>
-            <a href="#contact" class="btn btn-primary py-4 px-lg-5 d-none d-lg-block">Get A Quote<i class="fa fa-arrow-right ms-3"></i></a>
         </div>
     </nav>
-    <!-- Navbar End -->
 
-
-    <!-- Page Header Start -->
-    <div class="container-fluid page-header mb-5 p-0" style="background-image: url(img/contact.jpg);">
-        <div class="container-fluid page-header-inner py-5">
-            <div class="container text-center">
-                <h1 class="display-3 text-white mb-3 animated slideInDown">Careers</h1>
-                <nav aria-label="breadcrumb">
-                    <ol class="breadcrumb justify-content-center text-uppercase">
-                        <li class="breadcrumb-item"><a href="https://shindegroups.com">Home</a></li>
-                        <li class="breadcrumb-item text-white active" aria-current="page">Careers</li>
-                    </ol>
-                </nav>
+    <!-- Hero -->
+    <section class="careers-hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="badge-tag">
+                        <i class="fa fa-circle" style="font-size:8px;color:#22c55e;"></i>
+                        We're Hiring — Join Our Team
+                    </div>
+                    <h1>Build Your Career at <span>Shinde Groups</span></h1>
+                    <p>Be part of an ISO-certified automation company with 12+ years of excellence. Work alongside industry experts, grow your skills, and make an impact.</p>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="num">12+</div>
+                            <div class="lbl">Years Experience</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="num">15+</div>
+                            <div class="lbl">Expert Team</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="num">150+</div>
+                            <div class="lbl">Projects Done</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <div class="hero-visual">
+                        <div class="hero-card">
+                            <i class="fa fa-microchip"></i>
+                            <h5>Automation & PLC</h5>
+                            <p>Work with cutting-edge Siemens, ABB & Rockwell systems</p>
+                        </div>
+                        <div class="hero-card">
+                            <i class="fa fa-desktop"></i>
+                            <h5>SCADA & HMI</h5>
+                            <p>Design & program industrial monitoring systems</p>
+                        </div>
+                        <div class="hero-card">
+                            <i class="fa fa-bolt"></i>
+                            <h5>Panel Fabrication</h5>
+                            <p>Manufacture IEC-standard MCC, PCC, PLC panels</p>
+                        </div>
+                        <div class="hero-card">
+                            <i class="fa fa-chart-line"></i>
+                            <h5>Finance & Admin</h5>
+                            <p>Support our growing operations with financial expertise</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-    <!-- Page Header End -->
+    </section>
 
-
-    <!-- Contact Start -->
-    <div class="container-xxl py-5" id="contact">
-        <div class="container">
-            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
-                <h6 class="text-primary text-uppercase"></h6>
-                <h1 class="mb-5">JOB OPENING</h1>
+    <!-- Why Join Us -->
+    <section class="py-5" style="background:#fff;">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <span class="section-label">Why Shinde Groups</span>
+                <h2 class="section-title mt-2">Perks & <span>Benefits</span></h2>
+                <p class="text-muted mx-auto mt-3" style="max-width:520px;font-size:15px;">We invest in our people. Here's what makes Shinde Groups a great place to grow your career.</p>
             </div>
             <div class="row g-4">
-                <div class="col-12" style="text-align: center;">
-                    <div class="row gy-4">
-                        <div class="col-md-4">
-                            <div class="bg-light d-flex flex-column justify-content-center p-4">
-                                <h5 class="text-uppercase">Jr. Accountant</h5>
-                                 
-                                <p class="m-0"><i class="fa fa-envelope-open text-primary me-2"></i>Role & responsibilities:<br>
-
-
-Preparation of data for data migration activities, ensuring accuracy and completeness
-Assist in the preparation of budget data, compiling financial information to aid in budgeting processes
-Support general accounting tasks and assist the senior accounting team with daily operations<br>
-<br>
-Preferred candidate profile:
-<br>
-Strong attention to detail and accuracy
-Ability to work independently as well as part of a team
-Good communication skills for collaborating with internal teams
-<br>
-Role: Jr.Accountant<br>
-Industry Type: Manufacturing<br>
-Department: Finance & Accounting<br>
-Employment Type: Full Time<br>
-Role Category: Finance & Accounting - Other<br>
-Education<br>
-UG: B.A in Any Specialization</p> 
-                                 
-                                 <p class="m-0"><i class="fa fa-phone-alt text-primary me-2"></i>Mob.+917057807659</p>
-                                 
-                                 <p class="m-0"><i class="fa fa-envelope-open text-primary me-2"></i>Mail us: shyam@shindegroups.com</p>
-                         
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="bg-light d-flex flex-column justify-content-center p-4">
-                                <h5 class="text-uppercase">SCADA Developer</h5>
-                                
-                                <p class="m-0"><i class="fa fa-envelope-open text-primary me-2"></i>
-                               
-Skills/Expertise Required/Responsibilities:<br><br>
-
-•The engineer should be able to Designs, program and maintains SCADA/HMI (Human Machine Interface).<br>
-•Experience in Interfacing with the OPC Server/Client and other external systems.<br>
-•Experience in Tag Historian and report function implementation<br>
-•Integration of Maria db /Influx db with the SCADA backend using SQL Bridge.<br>
-•Backup and Restore operations.<br>
-•Managing alarms, indicators, and alert notification.<br>
-•Integration with email and other messaging services.<br>
-
-<br>
-Education<br><br>
-UG: B.Sc in Any Specialization
-  <p class="m-0"><i class="fa fa-phone-alt text-primary me-2"></i>Mob.+917057807659</p>
-                                 
-                                 <p class="m-0"><i class="fa fa-envelope-open text-primary me-2"></i>Mail us: shyam@shindegroups.com</p>
-                            </div>
-                        </div>
-                        </div>
-                        </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="perk-card h-100">
+                        <div class="perk-icon"><i class="fa fa-graduation-cap"></i></div>
+                        <h5>Continuous Learning</h5>
+                        <p>Access training programs, workshops, and certifications to stay ahead in industrial automation.</p>
                     </div>
                 </div>
-                <div class="col-md-6 wow fadeIn" data-wow-delay="0.1s">
-                    
-                    
-                  <iframe class="position-relative rounded w-200 h-100"
-                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3784.672873687278!2d73.82166027402637!3d18.453156171232337!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sSai%20Industrial%20Estate%20Sr.%20No.%2046%2F15%2C%20Manaji%20Nagar%2C%20Near%20Bank%20of%20Maharashtra%20Chowk%2C%20Narhe%20Road%2C%20Narhe%20Pune%2C%20411041!5e0!3m2!1sen!2sin!4v1687522742620!5m2!1sen!2sin"
-                        frameborder="0" style="min-height: 350px; border:0;" allowfullscreen="" aria-hidden="false"
-                        tabindex="0"></iframe> 
-                 </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="perk-card h-100">
+                        <div class="perk-icon"><i class="fa fa-briefcase"></i></div>
+                        <h5>Stable Employment</h5>
+                        <p>Full-time roles with competitive compensation and a clear career progression path.</p>
+                    </div>
                 </div>
-                <div class="col-md-6">
-                    <div class="wow fadeInUp" data-wow-delay="0.2s">
-                        <p class="mb-4" style="text-align: center;"><b>Let Us Assist You With All Your Automation-Related Needs. Fill The Form And Our Experts Will Get Back To You Soon.</b></p>
-                        <form method="post" class="row" id="submit-to-google-sheet1">
-                            <div class="row g-3">
-                                <div class="col-md-6">
-                                    <div class="form-floating">
-                                        <input type="text" class="form-control" id="name1" name="name" placeholder="Your Name">
-                                        <label for="name">Your Name</label>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="form-floating">
-                                        <input type="text" class="form-control" id="number1" name="number" placeholder="Subject">
-                                        <label for="subject">Your Contact Number</label>
-                                    </div>
-                                </div>
-                                <div class="col-md-12">
-                                    <div class="form-floating">
-                                        <input type="email" class="form-control" id="email1" name="email" placeholder="Your Email">
-                                        <label for="email">Your Email</label>
-                                    </div>
-                                </div>
-                                <div class="col-12">
-                                    <div class="form-floating">
-                                        <textarea class="form-control" placeholder="Leave a message here" id="message1" name="message" style="height: 100px"></textarea>
-                                        <label for="message">Message</label>
-                                    </div>
-                                </div>
-                                <div class="col-12">
-                                    <button id="contact_submit1" class="btn btn1 btn-primary w-100 py-3" type="button" onclick="submitFrm('1')">Send Message</button>
-                                    <button type="button" class="btn btn2 w-100" style="display:none;" disabled><i class="fa fa-refresh fa-spin"></i>Loading</button>
-                                </div>
-                            </div>
-                        </form>
+                <div class="col-md-6 col-lg-4">
+                    <div class="perk-card h-100">
+                        <div class="perk-icon"><i class="fa fa-industry"></i></div>
+                        <h5>Real-World Projects</h5>
+                        <p>Work on 150+ completed projects across pharma, food & beverage, and manufacturing sectors.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="perk-card h-100">
+                        <div class="perk-icon"><i class="fa fa-users"></i></div>
+                        <h5>Expert Mentorship</h5>
+                        <p>Learn directly from 15+ seasoned automation professionals with decades of experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="perk-card h-100">
+                        <div class="perk-icon"><i class="fa fa-certificate"></i></div>
+                        <h5>ISO Certified Standards</h5>
+                        <p>Work within internationally certified processes that shape your professional standards.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="perk-card h-100">
+                        <div class="perk-icon"><i class="fa fa-handshake"></i></div>
+                        <h5>Collaborative Culture</h5>
+                        <p>A supportive team environment where your ideas and contributions truly matter.</p>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Contact End -->
+    </section>
 
-<!-- logo -->
-    <div class="container-xxl wow fadeInUp" data-wow-delay="0.1s">
+    <!-- Job Openings -->
+    <section class="jobs-section" id="openings">
         <div class="container">
-            <div class="text-center">
-                <h6 class="text-primary text-uppercase">Our Customers</h6>
-                <h1>Our Beloved Customers!</h1>
+            <div class="text-center mb-5">
+                <span class="section-label">Open Positions</span>
+                <h2 class="section-title mt-2">Current <span>Job Openings</span></h2>
+                <p style="color:#94a3b8; max-width:480px; margin: 12px auto 0; font-size:15px;">Explore roles where your skills meet real-world engineering challenges.</p>
             </div>
-            <div class="owl-carousel testimonial-carousel text-center">
-                <img src="assets/img/logos/Artboard 1.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 2.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 3.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 4.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 5.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 6.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 7.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 8.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 9.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 10.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 11.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 12.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 13.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 14.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 15.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 16.png" alt="ADOBE">
-                <img src="assets/img/logos/Artboard 17.png" alt="ADOBE">
+            <div class="row g-4">
+
+                <!-- Job 1: Jr. Accountant -->
+                <div class="col-lg-6">
+                    <div class="job-card h-100">
+                        <span class="job-badge"><i class="fa fa-circle" style="font-size:7px;color:#22c55e;"></i> Open</span>
+                        <h3>Jr. Accountant</h3>
+                        <div class="job-meta">
+                            <div class="job-meta-item"><i class="fa fa-building"></i> Finance & Accounting</div>
+                            <div class="job-meta-item"><i class="fa fa-clock"></i> Full Time</div>
+                            <div class="job-meta-item"><i class="fa fa-map-marker-alt"></i> Pune, India</div>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Data Migration</span>
+                            <span class="skill-tag">Budget Preparation</span>
+                            <span class="skill-tag">MS Excel</span>
+                            <span class="skill-tag">Accounting</span>
+                            <span class="skill-tag">B.A / B.Com</span>
+                        </div>
+                        <div class="job-responsibilities">
+                            <h6>Key Responsibilities</h6>
+                            <ul>
+                                <li>Preparation of data for data migration activities, ensuring accuracy and completeness</li>
+                                <li>Assist in preparation of budget data and compile financial information</li>
+                                <li>Support general accounting tasks and assist the senior accounting team</li>
+                                <li>Strong attention to detail, accuracy, and good communication skills</li>
+                            </ul>
+                        </div>
+                        <div class="job-card-footer">
+                            <div class="job-contact">
+                                <a href="tel:+917057807659"><i class="fa fa-phone-alt"></i> +91 7057 807 659</a>
+                            </div>
+                            <a href="#apply-now" class="btn-apply" onclick="setJobField('Jr. Accountant')">
+                                Apply Now <i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 2: SCADA Developer -->
+                <div class="col-lg-6">
+                    <div class="job-card h-100">
+                        <span class="job-badge"><i class="fa fa-circle" style="font-size:7px;color:#22c55e;"></i> Open</span>
+                        <h3>SCADA Developer</h3>
+                        <div class="job-meta">
+                            <div class="job-meta-item"><i class="fa fa-building"></i> Engineering & IT</div>
+                            <div class="job-meta-item"><i class="fa fa-clock"></i> Full Time</div>
+                            <div class="job-meta-item"><i class="fa fa-map-marker-alt"></i> Pune, India</div>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SCADA / HMI</span>
+                            <span class="skill-tag">OPC Server</span>
+                            <span class="skill-tag">SQL Bridge</span>
+                            <span class="skill-tag">MariaDB / InfluxDB</span>
+                            <span class="skill-tag">B.Sc / B.E</span>
+                        </div>
+                        <div class="job-responsibilities">
+                            <h6>Key Responsibilities</h6>
+                            <ul>
+                                <li>Design, program and maintain SCADA/HMI systems</li>
+                                <li>Interfacing with OPC Server/Client and external systems</li>
+                                <li>Tag Historian and report function implementation</li>
+                                <li>Integration of MariaDB/InfluxDB via SQL Bridge</li>
+                                <li>Managing alarms, alerts, backup & restore operations</li>
+                            </ul>
+                        </div>
+                        <div class="job-card-footer">
+                            <div class="job-contact">
+                                <a href="tel:+917057807659"><i class="fa fa-phone-alt"></i> +91 7057 807 659</a>
+                            </div>
+                            <a href="#apply-now" class="btn-apply" onclick="setJobField('SCADA Developer')">
+                                Apply Now <i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA for more -->
+            <div class="text-center mt-5">
+                <p style="color:#94a3b8; margin-bottom:16px;">Don't see your role? We're always looking for talented people.</p>
+                <a href="#apply-now" class="btn-apply" style="display:inline-flex;">
+                    <i class="fa fa-paper-plane"></i> Send Us Your Resume
+                </a>
             </div>
         </div>
-    </div>
-    <!-- logo -->
+    </section>
 
-    <!-- Footer Start -->
-    <div class="container-fluid bg-dark text-light footer pt-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container py-5">
+    <!-- Apply Form -->
+    <section class="apply-section" id="apply-now">
+        <div class="container">
+            <div class="apply-card">
+                <div class="row g-0">
+                    <div class="col-lg-5">
+                        <div class="apply-card-left h-100">
+                            <h2>Ready to Join Us?</h2>
+                            <p>Fill in your details and we'll get back to you within 2 business days. We review every application personally.</p>
+                            <div class="apply-info-item">
+                                <div class="apply-info-icon"><i class="fa fa-envelope"></i></div>
+                                <div>
+                                    <h6>Email Us</h6>
+                                    <p>shyam@shindegroups.com</p>
+                                </div>
+                            </div>
+                            <div class="apply-info-item">
+                                <div class="apply-info-icon"><i class="fa fa-phone-alt"></i></div>
+                                <div>
+                                    <h6>Call Us</h6>
+                                    <p>+91 997 564 4816</p>
+                                </div>
+                            </div>
+                            <div class="apply-info-item">
+                                <div class="apply-info-icon"><i class="fa fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h6>Our Office</h6>
+                                    <p>Sai Industrial Estate, Narhe, Pune – 411041</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="apply-card-right">
+                            <h4 style="font-weight:800;margin-bottom:6px;">Application Form</h4>
+                            <p class="text-muted mb-4" style="font-size:14px;">All fields marked with * are required.</p>
+                            <form id="careerForm">
+                                <input type="hidden" name="access_key" value="f6d7959c-189c-43bb-bd48-3deaa9e9e75b">
+                                <input type="hidden" name="subject" value="New Career Application – Shinde Groups">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Full Name *</label>
+                                        <input type="text" class="form-control" name="name" id="applicant-name" placeholder="Your full name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Phone Number *</label>
+                                        <input type="tel" class="form-control" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" name="email" placeholder="you@example.com" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Position Applying For *</label>
+                                        <select class="form-select" name="position" id="position-field" required>
+                                            <option value="" disabled selected>Select a position</option>
+                                            <option value="Jr. Accountant">Jr. Accountant</option>
+                                            <option value="SCADA Developer">SCADA Developer</option>
+                                            <option value="Other / Open Application">Other / Open Application</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Highest Qualification</label>
+                                        <input type="text" class="form-control" name="qualification" placeholder="e.g. B.E Electrical">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Years of Experience</label>
+                                        <select class="form-select" name="experience">
+                                            <option value="Fresher">Fresher (0 years)</option>
+                                            <option value="0-1 year">0–1 year</option>
+                                            <option value="1-3 years">1–3 years</option>
+                                            <option value="3-5 years">3–5 years</option>
+                                            <option value="5+ years">5+ years</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Cover Message</label>
+                                        <textarea class="form-control" name="message" rows="4" placeholder="Tell us why you want to join Shinde Groups and what makes you a great fit..."></textarea>
+                                    </div>
+                                    <div class="col-12 mt-2">
+                                        <button type="submit" class="btn-submit" id="applyBtn">
+                                            <i class="fa fa-paper-plane"></i> Submit Application
+                                        </button>
+                                        <div id="submit-success"><i class="fa fa-check-circle me-2"></i>Application submitted! We'll be in touch within 2 business days.</div>
+                                        <div id="submit-error"><i class="fa fa-exclamation-circle me-2"></i>Something went wrong. Please email us directly.</div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
             <div class="row g-5">
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Corporate Office Address</h4>
-                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>902 A Sundaram Rudra Apartment keshnand Phata Near Nexa Showroom Wagholi Pune 412207</p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a href="tel:+919975644816">+91 997 564 4816</a></p>
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i><a href="mailto:shyam@shindegroups.com">shyam@shindegroups.com</a></p>
-                    <div class="d-flex pt-2">
-                        <a class="btn btn-outline-light btn-social" href="javascript:void(0);"><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-outline-light btn-social" href="javascript:void(0);"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-outline-light btn-social" href="javascript:void(0);"><i class="fab fa-instagram"></i></a>
-                        <a class="btn btn-outline-light btn-social" href="javascript:void(0);"><i class="fab fa-linkedin-in"></i></a>
+                <div class="col-lg-4">
+                    <img src="assets/img/logo.png" alt="Shinde Groups" style="height:44px;margin-bottom:16px;">
+                    <p style="color:#64748b;font-size:14px;line-height:1.7;margin-bottom:20px;">ISO certified control panel manufacturer in Pune. 12+ years of automation excellence.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/shyam.shinde.104" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.linkedin.com/in/shyam-shinde-398aa072/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/shindegroups/" target="_blank"><i class="fab fa-instagram"></i></a>
                     </div>
                 </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Factory Address</h4>
-                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Sai Industrial Estate Sr. No. 46/15, Manaji Nagar, Near Bank of Maharashtra Chowk, Narhe Road, Narhe Pune, 411041</p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a href="tel:+919975644816">+91 997 564 4816</a></p>
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i><a href="mailto:shyam@shindegroups.com">shyam@shindegroups.com</a></p>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Quick Links</h5>
+                    <a href="https://shindegroups.com">Home</a>
+                    <a href="https://shindegroups.com/about">About</a>
+                    <a href="https://shindegroups.com/products">Products</a>
+                    <a href="https://shindegroups.com/contact">Contact</a>
                 </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Products</h4>
-                    <a class="btn btn-link" href="products#products">PCC Panels</a>
-                    <a class="btn btn-link" href="products#products">MCC Panels</a>
-                    <a class="btn btn-link" href="products#products">Module Panels</a>
-                    <a class="btn btn-link" href="products#products">Starter Panels</a>
-                    <a class="btn btn-link" href="products#products">PLC & RIO Panels</a>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Open Positions</h5>
+                    <a href="#openings">Jr. Accountant</a>
+                    <a href="#openings">SCADA Developer</a>
+                    <a href="#apply-now">Open Application</a>
                 </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Products</h4>
-                    <a class="btn btn-link" href="products#products">Pneumatic Control Panels</a>
-                    <a class="btn btn-link" href="products#products">RCP & Junction Box</a>
-                    <a class="btn btn-link" href="products#products">Instrument & Mimic Panels</a>
-                    <a class="btn btn-link" href="products#products">Wiring & Harness</a>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Contact</h5>
+                    <p><i class="fa fa-map-marker-alt me-2" style="color:#60a5fa;"></i>Sai Industrial Estate, Narhe, Pune 411041</p>
+                    <a href="tel:+919975644816"><i class="fa fa-phone-alt me-2" style="color:#60a5fa;"></i>+91 997 564 4816</a>
+                    <a href="mailto:shyam@shindegroups.com"><i class="fa fa-envelope me-2" style="color:#60a5fa;"></i>shyam@shindegroups.com</a>
                 </div>
             </div>
         </div>
-        <div class="container">
-            <div class="copyright">
-                <div class="row">
-                    <div class="col-md-5 text-center text-md-start">
-                        <div class="footer-menu">
-                            <a href="https://shindegroups.com">Home</a>
-                            <a href="about">About</a>
-                            <a href="products">Products</a>
-                            <a href="contact">Contact</a>
-                        </div><br>
-                    </div>
-                    <div class="col-md-7 text-center text-md-end mb-3 mb-md-0">
-                        Copyright &copy; 2023 Shinde Groups | All Right Reserved | Designed By <a href="https://digitizemojo.in" target="_blank">Digitize Mojo</a>
-                    </div>
-                </div>
+        <div class="footer-bottom">
+            <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <p>Copyright &copy; 2026 Shinde Groups. All rights reserved.</p>
+                <p>Designed by <a href="https://github.com/dipakkadamb" target="_blank" style="color:#60a5fa;display:inline;">Dipak Kadamb</a></p>
             </div>
         </div>
-    </div>
-    <!-- Footer End -->
-
+    </footer>
 
     <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    <a href="#" class="back-to-top" id="backToTop"><i class="fa fa-arrow-up"></i></a>
 
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/lib/wow/wow.min.js"></script>
-    <script src="assets/lib/easing/easing.min.js"></script>
-    <script src="assets/lib/waypoints/waypoints.min.js"></script>
-    <script src="assets/lib/counterup/counterup.min.js"></script>
-    <script src="assets/lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="assets/lib/tempusdominus/js/moment.min.js"></script>
-    <script src="assets/lib/tempusdominus/js/moment-timezone.min.js"></script>
-    <script src="assets/lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+    <script>
+        // Dynamic year
+        document.getElementById('fyear').textContent = new Date().getFullYear();
 
-    <!-- Template Javascript -->
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/contact.js"></script>
+        // Back to top
+        const btn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            btn.classList.toggle('visible', window.scrollY > 300);
+        });
+
+        // Set job field from Apply Now buttons
+        function setJobField(jobTitle) {
+            setTimeout(() => {
+                const sel = document.getElementById('position-field');
+                if (sel) sel.value = jobTitle;
+            }, 100);
+        }
+
+        // Form submission via Web3Forms
+        document.getElementById('careerForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const btn = document.getElementById('applyBtn');
+            const successEl = document.getElementById('submit-success');
+            const errorEl = document.getElementById('submit-error');
+
+            btn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> Submitting...';
+            btn.disabled = true;
+            successEl.style.display = 'none';
+            errorEl.style.display = 'none';
+
+            const formData = new FormData(this);
+            const json = JSON.stringify(Object.fromEntries(formData));
+
+            try {
+                const res = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: json
+                });
+                const data = await res.json();
+                if (res.ok) {
+                    successEl.style.display = 'block';
+                    this.reset();
+                    setTimeout(() => successEl.style.display = 'none', 6000);
+                } else {
+                    throw new Error(data.message);
+                }
+            } catch (err) {
+                errorEl.style.display = 'block';
+                setTimeout(() => errorEl.style.display = 'none', 6000);
+            } finally {
+                btn.innerHTML = '<i class="fa fa-paper-plane"></i> Submit Application';
+                btn.disabled = false;
+            }
+        });
+    </script>
 
 </body>
-
 </html>
